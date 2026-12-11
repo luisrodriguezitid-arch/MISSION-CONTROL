@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS mission_control CHARACTER SET utf8mb4;
+USE mission_control;
+CREATE TABLE IF NOT EXISTS users (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(30) NOT NULL UNIQUE, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS planets (id VARCHAR(20) PRIMARY KEY, name VARCHAR(40) NOT NULL, unlock_mission_id VARCHAR(20) NULL, mission_count INT NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS components (id INT AUTO_INCREMENT PRIMARY KEY, code VARCHAR(30) NOT NULL UNIQUE, name VARCHAR(60) NOT NULL, type VARCHAR(20) NOT NULL, description VARCHAR(200), mass INT, cost INT, energy_use INT, fuel_capacity INT, cargo_capacity INT, hull_strength INT, thrust INT, energy_output INT);
+CREATE TABLE IF NOT EXISTS missions (id VARCHAR(20) PRIMARY KEY, planet_id VARCHAR(20) NOT NULL, title VARCHAR(80) NOT NULL, time_limit INT NOT NULL, data JSON NOT NULL, FOREIGN KEY (planet_id) REFERENCES planets(id));
+CREATE TABLE IF NOT EXISTS ships (id INT AUTO_INCREMENT PRIMARY KEY, user_id INT NOT NULL, mission_id VARCHAR(20) NOT NULL, name VARCHAR(40) NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, FOREIGN KEY (user_id) REFERENCES users(id));
+CREATE TABLE IF NOT EXISTS ship_components (ship_id INT NOT NULL, component_id INT NOT NULL, quantity INT NOT NULL, PRIMARY KEY (ship_id, component_id), FOREIGN KEY (ship_id) REFERENCES ships(id), FOREIGN KEY (component_id) REFERENCES components(id));
+CREATE TABLE IF NOT EXISTS results (id INT AUTO_INCREMENT PRIMARY KEY, client_ref VARCHAR(60) NOT NULL UNIQUE, user_id INT NOT NULL, mission_id VARCHAR(20) NOT NULL, ship_id INT NOT NULL, score INT NOT NULL, status ENUM('completed','failed','aborted') NOT NULL, fuel_remaining DECIMAL(5,2), energy_remaining DECIMAL(5,2), duration_seconds INT, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP, FOREIGN KEY (user_id) REFERENCES users(id));
