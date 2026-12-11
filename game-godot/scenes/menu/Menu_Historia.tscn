@@ -1,0 +1,151 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/menu/fondo_historia.jpeg" id="1_1iqdc"]
+[ext_resource type="Script" path="res://scenes/menu/menu_historia.gd" id="1_kx1su"]
+[ext_resource type="Texture2D" path="res://assets/menu/historiasinfondo.png" id="2_la1w4"]
+[ext_resource type="Texture2D" path="res://assets/menu/cuadrohistoria.png" id="3_kx1su"]
+[ext_resource type="FontFile" path="res://assets/fonts_silkscreen/Silkscreen-Regular.ttf" id="4_idmo7"]
+[ext_resource type="FontFile" path="res://assets/fonts_silkscreen/Silkscreen-Bold.ttf" id="5_la1w4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ua0o1"]
+bg_color = Color(0.105882354, 0.09803922, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.42352942, 0.39215687, 0.70980394, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w25mp"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhhxo"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[node name="MenuHistoria" type="Control" unique_id=1852963835]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kx1su")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1139713249]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=1720057691]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_1iqdc")
+
+[node name="Titulo" type="TextureRect" parent="." unique_id=180404701]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -274.0
+offset_top = -327.0
+offset_right = 524.0
+offset_bottom = -36.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.68494207, 0.6346025)
+texture = ExtResource("2_la1w4")
+
+[node name="Info" type="TextureRect" parent="." unique_id=1457379915]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -587.0
+offset_top = -196.0
+offset_right = -74.0
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2.1842196, 1.6371692)
+texture = ExtResource("3_kx1su")
+
+[node name="Label" type="Label" parent="." unique_id=1618341702]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.441
+anchor_right = 0.5
+anchor_bottom = 0.441
+offset_left = -464.0
+offset_top = -92.768005
+offset_right = 594.0
+offset_bottom = 49.231995
+scale = Vector2(0.86376995, 2.360768)
+theme_override_fonts/font = ExtResource("4_idmo7")
+theme_override_font_sizes/font_size = 20
+text = "Año 2087. La Tierra se está quedando sin energía. Las agencias espaciales
+cerraron una por una, y solo queda un centro de control abandonado, con las
+luces a medias y una consola que nadie había encendido en años.
+
+Tú eres el nuevo director de Mission Control."
+
+[node name="Button" type="Button" parent="." unique_id=475766922]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.86700004
+anchor_top = 0.952
+anchor_right = 0.86700004
+anchor_bottom = 0.952
+offset_left = -133.78406
+offset_top = -16.895996
+offset_right = 134.21594
+offset_bottom = 17.104004
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("5_la1w4")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_ua0o1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_w25mp")
+theme_override_styles/hover = SubResource("StyleBoxFlat_yhhxo")
+text = "Regresar al menu
+"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

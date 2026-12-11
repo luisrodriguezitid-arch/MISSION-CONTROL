@@ -1,0 +1,300 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/menu/menu_principal.gd" id="1_4mcpf"]
+[ext_resource type="Texture2D" path="res://assets/menu/fondo.jpeg" id="1_4yl6o"]
+[ext_resource type="Texture2D" path="res://assets/menu/Misioncontrolsinfondo.png" id="2_28145"]
+[ext_resource type="FontFile" path="res://assets/fonts_silkscreen/Silkscreen-Bold.ttf" id="3_28145"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bke7r"]
+bg_color = Color(0.105882354, 0.09803922, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.42352942, 0.39215687, 0.70980394, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4mcpf"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_28145"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ua0o1"]
+bg_color = Color(0.105882354, 0.09803922, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.42352942, 0.39215687, 0.70980394, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_luowc"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3ujmp"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yhhxo"]
+bg_color = Color(0.105882354, 0.09803922, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.42352942, 0.39215687, 0.70980394, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_13gn6"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w25mp"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h1bqo"]
+bg_color = Color(0.105882354, 0.09803922, 0.21176471, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.42352942, 0.39215687, 0.70980394, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p5kh1"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h2rkm"]
+bg_color = Color(0.105882354, 0.90588236, 1, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.72156864, 0.972549, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 1
+
+[node name="MenuPrincipal" type="Control" unique_id=864520654]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4mcpf")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=63724262]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=939649402]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 11.0
+offset_right = 3.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_4yl6o")
+
+[node name="Mision" type="TextureRect" parent="." unique_id=872323968]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -330.0
+offset_top = 43.0
+offset_right = 453.0
+offset_bottom = 375.0
+grow_horizontal = 2
+scale = Vector2(0.8425444, 0.771582)
+texture = ExtResource("2_28145")
+
+[node name="Jugar" type="Button" parent="." unique_id=601597714]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.513
+anchor_top = 0.57000005
+anchor_right = 0.513
+anchor_bottom = 0.57000005
+offset_left = -58.976013
+offset_top = -19.360046
+offset_right = 58.023987
+offset_bottom = 19.639954
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_28145")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_bke7r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4mcpf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_28145")
+text = "Jugar"
+
+[node name="Historia" type="Button" parent="." unique_id=1960469065]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51100004
+anchor_top = 0.64400005
+anchor_right = 0.51100004
+anchor_bottom = 0.64400005
+offset_left = -85.67206
+offset_top = -19.312042
+offset_right = 85.32794
+offset_bottom = 19.687958
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_28145")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_ua0o1")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_luowc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3ujmp")
+text = "Historia"
+
+[node name="Opciones" type="Button" parent="." unique_id=1171724153]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.512
+anchor_top = 0.726
+anchor_right = 0.512
+anchor_bottom = 0.726
+offset_left = -86.824036
+offset_top = -20.447998
+offset_right = 87.175964
+offset_bottom = 20.552002
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_28145")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_yhhxo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_13gn6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w25mp")
+text = "Opciones"
+
+[node name="Salir" type="Button" parent="." unique_id=1240485076]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.51000005
+anchor_top = 0.80200005
+anchor_right = 0.51000005
+anchor_bottom = 0.80200005
+offset_left = -51.52008
+offset_top = -19.696045
+offset_right = 51.47992
+offset_bottom = 19.303955
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("3_28145")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_h1bqo")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_p5kh1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_h2rkm")
+text = "Salir"
+
+[connection signal="pressed" from="Historia" to="." method="_on_historia_pressed"]
+[connection signal="pressed" from="Opciones" to="." method="_on_opciones_pressed"]
+[connection signal="pressed" from="Salir" to="." method="_on_salir_pressed"]
